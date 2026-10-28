@@ -1,6 +1,6 @@
 # Installing plugins
 
-Applies to FocusRGB `develop` at `fc569c3` (pre-Slice 21). Desktop packaging and an installer are not released yet; follow the [repository build instructions](https://github.com/FocusRGB/FocusRGB#build-and-test).
+Applies to FocusRGB `develop` at `fc569c3` (pre-Slice 20). Desktop packaging and an installer are not released yet; follow the [repository build instructions](https://github.com/FocusRGB/FocusRGB#build-and-test).
 
 ## Official plugins
 

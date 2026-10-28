@@ -1,6 +1,6 @@
 # SignalRGB plugin
 
-Applies to **FocusRGB-Plugin-SignalRGB v1.0.0** (contract 1.0, published .NET SDK 1.0.0) and FocusRGB `develop` at `fc569c3` (pre-Slice 21).
+Applies to **FocusRGB-Plugin-SignalRGB v1.0.0** (contract 1.0, published .NET SDK 1.0.0) and FocusRGB `develop` at `fc569c3` (pre-Slice 20).
 
 ## Requirements and setup
 

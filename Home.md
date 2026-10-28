@@ -1,6 +1,6 @@
 # FocusRGB
 
-Applies to the implemented FocusRGB `develop` features at `fc569c3` (pre-Slice 21), SignalRGB plugin **v1.0.0**, and the published .NET SDK **1.2.0**. The desktop app is still under development; this page does not describe a packaged desktop release.
+Applies to the implemented FocusRGB `develop` features at `fc569c3` (pre-Slice 20), SignalRGB plugin **v1.0.0**, and the published .NET SDK **1.2.0**. The desktop app is still under development; this page does not describe a packaged desktop release.
 
 FocusRGB selects reusable lighting profiles manually or from ordered application and game mappings. The first eligible mapping wins. Profiles delegate output to explicitly enabled plugins; the displayed desired profile and the output actually reported by a plugin can differ.
 
