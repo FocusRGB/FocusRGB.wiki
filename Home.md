@@ -6,6 +6,7 @@ FocusRGB selects reusable lighting profiles manually or from ordered application
 
 - [Installing plugins](Installing-plugins)
 - [SignalRGB plugin](SignalRGB-plugin)
+- [Local MCP diagnostics and isolated instances (develop)](Local-MCP-and-isolated-instances)
 - [Application source and build instructions](https://github.com/FocusRGB/FocusRGB)
 - [Official SDK](https://github.com/FocusRGB/FocusRGB-Plugin-SDK)
 - [Official SignalRGB plugin and releases](https://github.com/FocusRGB/FocusRGB-Plugin-SignalRGB/releases)
