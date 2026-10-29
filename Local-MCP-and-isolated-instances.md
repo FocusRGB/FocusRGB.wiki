@@ -2,6 +2,8 @@
 
 Applies to FocusRGB develop at 69e575d (PR #187). These are implemented development features, not a packaged desktop release.
 
+Debugging mode update: [PR #193](https://github.com/FocusRGB/FocusRGB/pull/193) for [#190](https://github.com/FocusRGB/FocusRGB/issues/190), pending review/merge. The behavior below describes that update; earlier builds do not have the separate switch.
+
 For an isolated desktop instance, run `FocusRGB.exe --data-dir "D:\FocusRGB-test"` (or set
 `FOCUSRGB_DATA_DIR`). The command-line path takes precedence; otherwise the default remains
 `%LOCALAPPDATA%\FocusRGB`. Settings, state, native setup, plugins and their data, caches, logs and
@@ -15,6 +17,18 @@ enable MCP or approve mutations. Do not copy a live instance's credentials into 
 Enable **Settings → Local MCP → Enable local MCP tools** in the selected instance before connecting
 the `FocusRgb.Mcp.exe` stdio adapter. Read tools require no approval; every mutation still requires
 explicit, single-use approval in the app. MCP cannot enable itself or approve its own requests.
+**Settings → Diagnostics → Debugging mode** is separate and off by default. Use the Settings **Save**
+button to apply it without restarting. With Debugging mode off, the five diagnostic tools below
+return `status: "disabled"`; the selection trace, plugin start history and recent-log buffer are
+cleared and stop recording. **Enable basic diagnostic logging** is off and disabled. Existing crash
+handling is unchanged. With the mode on, in-memory diagnostics are enabled; basic file logging
+remains a separate option. MCP cannot change Debugging mode, including through `applySettings`.
+
+The Local MCP switch/listener, ordinary read tools and approval-gated mutations remain independent
+and continue to work when Debugging mode is off. Debugging mode does not enable Local MCP.
+Settings schema v7 migrates older settings with diagnostic logging on to Debugging mode on;
+otherwise the mode starts off. The same migration applies to `settings.last-known-good.json` recovery.
+
 The existing reads are `listProfiles`, `listApplicationGroups`, `listMappings`, `listPlugins`,
 `listDevices`, `getStatus` and `explainActiveSelection`. Diagnostic reads add:
 
@@ -35,7 +49,7 @@ are conservatively redacted, so some resource identifiers may be omitted. No win
 lines, raw settings, credentials, plugin configuration or log files are returned. Catalog age is
 unknown until discovery is queried; this read does not trigger network discovery. Output timestamps
 describe acknowledged binding calls, not RGB-frame or hardware observations; provider-managed scopes
-do not enumerate physical devices. Diagnostic adapters return `status: "disabled"` with MCP off and
+do not enumerate physical devices. Diagnostic adapters return `status: "disabled"` with MCP or Debugging mode off and
 `status: "unavailable"` when the instance cannot be reached, without exposing local paths or errors.
 These diagnostics add no mutation or plugin-protocol surface.
 
