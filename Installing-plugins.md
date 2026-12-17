@@ -1,6 +1,6 @@
 # Installing plugins
 
-Applies to FocusRGB `develop` at `fc569c3` (pre-Slice 20). Desktop packaging and an installer are not released yet; follow the [repository build instructions](https://github.com/FocusRGB/FocusRGB#build-and-test).
+Applies to FocusRGB `develop` at `f87ffb3`. Desktop packaging and an installer are not released yet; follow the [repository build instructions](https://github.com/FocusRGB/FocusRGB#build-and-test).
 
 ## Official plugins
 
@@ -19,6 +19,8 @@ Use the custom-install controls on **Plugins** to choose a ZIP, a GitHub reposit
 
 Only install custom code you trust. A plugin runs as a separate process with your Windows account's access; the manifest's resources describe its expected use, not a security sandbox.
 
+Device drivers (such as `driver-strip-wled`) install through the custom ZIP path for now and appear under **Devices** rather than **Plugins**. See [WLED driver and native devices](WLED-driver).
+
 ## Configuration and removal
 
 **Configure** is available when the package provides the supported settings schema. Changes are saved under `%LOCALAPPDATA%\FocusRGB\plugin-data\<id>\settings.json`, separately from the installed package. **Reset** restores field defaults in the editor; **Cancel** does not save. If saved data is malformed or oversized, Configure opens defaults with a recovery notice and archives the original before an explicit save.
@@ -27,4 +29,4 @@ Only install custom code you trust. A plugin runs as a separate process with you
 
 See [SignalRGB plugin](SignalRGB-plugin) for that provider's requirements and limitations.
 
-Assisted-by: OpenAI Codex
+Assisted-by: Antigravity
