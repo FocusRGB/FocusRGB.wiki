@@ -1,6 +1,6 @@
 # FocusRGB
 
-Applies to the implemented FocusRGB `develop` features at `f87ffb3` (native rendering, layout editor, stacked groups, and driver output), SignalRGB plugin **v0.2.0**, Steam plugin **v0.1.2**, the published .NET SDK **1.5.0**, and the WLED strip driver (**FocusRGB-Driver-Strip-WLED**). The desktop app is still under development; this page does not describe a packaged desktop release.
+Applies to the implemented FocusRGB `develop` features at `eecfd5d` (native rendering, layout editor, stacked groups, and driver output), SignalRGB plugin **v0.2.0**, Steam plugin **v0.1.2**, the published .NET SDK **1.5.0**, and the WLED strip driver (**FocusRGB-Driver-Strip-WLED** **v0.1.0**). The desktop app is still under development; this page does not describe a packaged desktop release.
 
 FocusRGB selects reusable lighting profiles manually or from ordered application and game mappings. The first eligible mapping wins. Profiles can delegate output to enabled plugins or render natively to placed devices through installed drivers; the displayed desired profile and the output actually reported by a plugin can differ.
 

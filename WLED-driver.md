@@ -1,12 +1,12 @@
 # WLED driver and native devices
 
-Applies to `FocusRGB` `develop` (`f87ffb3`), `FocusRGB-Driver-Strip-WLED` (`02a6cb2`, protocol `1.5`, `FocusRgb.PluginSdk` `1.5.0`). This page documents the WLED strip driver (`driver-strip-wled`) and native device management in `FocusRGB`.
+Applies to `FocusRGB` `develop` (`eecfd5d`), `FocusRGB-Driver-Strip-WLED` **v0.1.0** (protocol `1.5`, `FocusRgb.PluginSdk` `1.5.0`). This page documents the WLED strip driver (`driver-strip-wled`) and native device management in `FocusRGB`.
 
 ## Installation
 
-1. Download or build `FocusRGB-Driver-Strip-WLED.zip` from [FocusRGB-Driver-Strip-WLED](https://github.com/FocusRGB/FocusRGB-Driver-Strip-WLED).
-2. In `FocusRGB`, open **Plugins** and use the custom ZIP installation path to install `FocusRGB-Driver-Strip-WLED.zip`. Review the manifest (`id`: `driver-strip-wled`, `roles`: `driver`, `resources`: `network.lan`) before confirming.
-3. Once installed, drivers are managed under **Devices** rather than listed in **Plugins**. Direct discovery, installation, and removal of drivers from **Devices** is tracked in [FocusRGB#240](https://github.com/FocusRGB/FocusRGB/issues/240).
+1. **Online in Devices (recommended):** Open **Settings** and enable **Include beta/pre-release plugins** (required for `0.x` pre-releases), then open **Devices** to discover, install, update, or remove `driver-strip-wled` directly.
+2. **Custom ZIP:** Alternatively, download `FocusRGB-Driver-Strip-WLED.zip` from [FocusRGB-Driver-Strip-WLED releases](https://github.com/FocusRGB/FocusRGB-Driver-Strip-WLED/releases) and install it via **Plugins → Custom ZIP**. Review the manifest (`id`: `driver-strip-wled`, `roles`: `driver`, `resources`: `network.lan`) before confirming.
+3. Once installed, drivers are managed under **Devices** rather than listed in **Plugins**.
 
 ## WLED discovery
 
@@ -22,7 +22,8 @@ Applies to `FocusRGB` `develop` (`f87ffb3`), `FocusRGB-Driver-Strip-WLED` (`02a6
 
 ## Device management and native output
 
-- **Devices tab:** Lists installed driver plugins and discovered devices with their online/offline status, name, zones, and LED count. Known offline devices retain their canonical hardware identity (normalized MAC address for WLED).
+- **Devices tab:** Lists installed driver plugins and discovered devices with their online/offline status, name, zones (`main` with LED count read from `/json/info` `leds.count`), and update/removal actions. Known offline devices retain their canonical hardware identity (normalized MAC address for WLED).
+- **Lighting source:** Switch **Settings → Lighting source** to **FocusRGB Built-in** and save to stream native effects directly to placed driver devices.
 - **Layout placement:** Place reported WLED devices and zones in the **Layout** editor.
 - **Lighting frame rate:** Configure output cadence under **Settings → Lighting frame rate** (`15`, `30`, or `60` fps; default `30`).
 - **Apply native setup:** Use **Apply native setup** to save the current built-in effect, layout, and assigned devices (`native-setup.json`) for native fallback.
