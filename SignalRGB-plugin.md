@@ -1,6 +1,17 @@
 # SignalRGB plugin
 
-Applies to **FocusRGB-Plugin-SignalRGB v1.0.0** (contract 1.0, published .NET SDK 1.0.0) and FocusRGB `develop` at `fc569c3` (pre-Slice 20).
+Applies to **FocusRGB-Plugin-SignalRGB** and FocusRGB `develop` (fresh installs default to **FocusRGB Built-in** lighting; SignalRGB is an optional external provider plugin).
+
+## Migrating from SignalRGB to FocusRGB Built-in
+
+If you previously used SignalRGB as your external provider and want FocusRGB to drive your devices independently:
+
+1. **Install native drivers:** Install and enable the driver plugins for your hardware from the **Plugins** tab—see [WLED driver](WLED-driver), [Razer driver](Razer-driver), and [Playground](Playground).
+2. **Assign and place devices:** Open the **Layout** tab and place your enabled driver devices on the canvas.
+3. **Switch lighting source:** Open **Settings → General**, change **Lighting source** from **External provider** to **FocusRGB Built-in**, and save. Your existing SignalRGB profile bindings remain preserved, and FocusRGB restores each profile's last saved built-in effect and layout whenever you switch back to **FocusRGB Built-in**.
+4. **Review profile effects:** Open **Profiles** and verify the built-in effect and layout for each profile (fresh-install defaults use **Aurora Gradient** for `Default` and `Programming`, **Screen Ambience** for `Movie`, and **Horizontal Rainbow** for `Music`; additional effects such as an audio-reactive visualizer are tracked in [FocusRGB#270](https://github.com/FocusRGB/FocusRGB/issues/270)).
+5. **Save native fallback (optional):** On the **Devices** tab, click **Apply native setup** to store your active profile's built-in effect, layout, and assigned devices for fallback.
+6. **Verify with SignalRGB stopped:** Exit SignalRGB completely and confirm your required profiles, native drivers, and other plugins (such as Steam) work independently. Uninstalling SignalRGB or changing its system startup is a separate manual action.
 
 ## Requirements and setup
 
@@ -28,4 +39,4 @@ The manifest declares `process.read` to detect the running provider, `filesystem
 
 Source and releases: [FocusRGB-Plugin-SignalRGB](https://github.com/FocusRGB/FocusRGB-Plugin-SignalRGB).
 
-Assisted-by: OpenAI Codex
+Assisted-by: Antigravity
