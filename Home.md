@@ -5,13 +5,15 @@ Applies to the implemented FocusRGB `develop` features at `a94e9b8` (native rend
 FocusRGB selects reusable lighting profiles manually or from ordered application and game mappings. The first eligible mapping wins. Profiles can delegate output to enabled plugins or render natively to placed devices through installed drivers; the displayed desired profile and the output actually reported by a plugin can differ.
 
 - [Installing plugins](Installing-plugins)
+- [Playground output plugin](Playground)
 - [WLED driver and native devices](WLED-driver)
 - [Razer driver (BlackWidow V4)](Razer-driver)
 - [SignalRGB plugin](SignalRGB-plugin)
 - [Local MCP diagnostics and isolated instances (develop)](Local-MCP-and-isolated-instances)
 - [Application source and build instructions](https://github.com/FocusRGB/FocusRGB)
 - [Official SDK](https://github.com/FocusRGB/FocusRGB-SDK)
-- [Official WLED strip driver](https://github.com/FocusRGB/FocusRGB-Driver-Strip-WLED)
+- [Official Playground plugin](https://github.com/FocusRGB/FocusRGB-Plugin-Playground)
+- [Official WLED strip driver](https://github.com/FocusRGB/FocusRGB-Driver-WLED)
 - [Official Razer driver](https://github.com/FocusRGB/FocusRGB-Driver-Razer)
 - [Official SignalRGB plugin and releases](https://github.com/FocusRGB/FocusRGB-Plugin-SignalRGB/releases)
 - [Official Steam discovery plugin](https://github.com/FocusRGB/FocusRGB-Plugin-Steam)
